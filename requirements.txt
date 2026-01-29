@@ -1,0 +1,7 @@
+torchxrayvision
+sckit-image
+
+# Evaluation metrics
+nltk
+rouge-score
+pycocoevalcap

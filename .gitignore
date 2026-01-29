@@ -1,0 +1,42 @@
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+logs/
+
+# Data
+data/
+*.csv
+*.json
+*.parquet
+*.h5
+
+# Model Checkpoints and Artifacts
+checkpoints/
+decoder_checkpoints/
+decoder_medical_checkpoints/
+decoder_medical_debug/
+evaluation_results/
+*.pt
+*.pth
+*.ckpt
+
+# IDEs
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
